@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 — 2026-12-06
+
+- Add OSCAL compliance profile, five local controls (106 total), seven linked synthetic JSON documents and seven pinned official JSON schemas (downloaded separately).
+- Add offline schema validation, limited lab bundle checks, 11 unit tests and CI.
+- Preserve earlier control IDs; reassess scope and evidence before migrating reports. No general resolver, automatic export or compliance certification.
+
 ## 0.5.0 — 2026-12-06
 
 - Add threat modeling and architecture assurance profile, 10 local controls (101 total), STRIDE, risk governance and resilience guidance.

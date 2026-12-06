@@ -1,0 +1,67 @@
+{
+  "assessment-results": {
+    "uuid": "00000000-0000-4000-8000-000000000006",
+    "metadata": {
+      "title": "Synthetic assessment results",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "import-ap": {
+      "href": "ap.json"
+    },
+    "results": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000029",
+        "title": "Example review",
+        "description": "No real assessment; synthetic record of missing evidence.",
+        "start": "2026-12-06T12:00:00Z",
+        "end": "2026-12-06T12:00:00Z",
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "demo-access"
+                },
+                {
+                  "control-id": "demo-review"
+                }
+              ]
+            }
+          ]
+        },
+        "observations": [
+          {
+            "uuid": "00000000-0000-4000-8000-000000000030",
+            "title": "Review not demonstrated",
+            "description": "Synthetic observation only; no real testing took place.",
+            "methods": [
+              "EXAMINE"
+            ],
+            "types": [
+              "finding"
+            ],
+            "collected": "2026-12-06T12:00:00Z"
+          }
+        ],
+        "risks": [
+          {
+            "uuid": "00000000-0000-4000-8000-000000000031",
+            "title": "Review evidence missing",
+            "description": "The synthetic scenario lacks review evidence.",
+            "statement": "Without confirmed review, effectiveness is unknown.",
+            "status": "open",
+            "deadline": "2027-01-31T12:00:00Z",
+            "related-observations": [
+              {
+                "observation-uuid": "00000000-0000-4000-8000-000000000030"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

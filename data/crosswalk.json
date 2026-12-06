@@ -307,6 +307,25 @@
       ],
       "evidence": "Architecture assurance: модель, риск, границы, отказ и повторная оценка; цели оценки отдельно",
       "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-75",
+        "ENG-76",
+        "ENG-77",
+        "ENG-78",
+        "ENG-79"
+      ],
+      "nist_ids": [
+        "pl-2",
+        "ca-2",
+        "ca-5",
+        "ca-7",
+        "cm-3",
+        "au-9"
+      ],
+      "evidence": "OSCAL lifecycle: versions, assessment records, risk traceability; applicable objectives assessed separately",
+      "relation": "related"
     }
   ]
 }

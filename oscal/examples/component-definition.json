@@ -1,0 +1,34 @@
+{
+  "component-definition": {
+    "uuid": "00000000-0000-4000-8000-000000000003",
+    "metadata": {
+      "title": "Synthetic gateway component",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "components": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000010",
+        "type": "software",
+        "title": "Example gateway",
+        "description": "Illustrative policy enforcement component.",
+        "control-implementations": [
+          {
+            "uuid": "00000000-0000-4000-8000-000000000011",
+            "source": "profile.json",
+            "description": "Proposed coverage, not verified.",
+            "implemented-requirements": [
+              {
+                "uuid": "00000000-0000-4000-8000-000000000012",
+                "control-id": "demo-access",
+                "description": "Illustrative resource authorization."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

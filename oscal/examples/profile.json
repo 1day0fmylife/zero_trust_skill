@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "uuid": "00000000-0000-4000-8000-000000000002",
+    "metadata": {
+      "title": "Synthetic baseline",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "imports": [
+      {
+        "href": "catalog.json",
+        "include-controls": [
+          {
+            "with-ids": [
+              "demo-access",
+              "demo-review"
+            ]
+          }
+        ]
+      }
+    ],
+    "merge": {
+      "as-is": true
+    }
+  }
+}

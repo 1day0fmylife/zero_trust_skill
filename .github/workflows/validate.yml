@@ -35,3 +35,15 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/fetch_policy_tools.py "$RUNNER_TEMP/zta-tools"
       - run: python3 scripts/policy_lab.py --opa "$RUNNER_TEMP/zta-tools/opa" --cedar "$RUNNER_TEMP/zta-tools/cedar"
+  verify-oscal-documents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m venv "$RUNNER_TEMP/oscal-venv"
+      - run: "$RUNNER_TEMP/oscal-venv/bin/python" -m pip install -r requirements-oscal.txt
+      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py fetch
+      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py verify
+      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py bundle oscal/examples
