@@ -1,0 +1,443 @@
+{
+  "contract_version": 1,
+  "vectors": [
+    {
+      "id": "allow-base",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "ALLOW"
+    },
+    {
+      "id": "allow-fresh-limit",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 300
+      },
+      "normalized": true,
+      "expected": "ALLOW"
+    },
+    {
+      "id": "allow-age-zero",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 0
+      },
+      "normalized": true,
+      "expected": "ALLOW"
+    },
+    {
+      "id": "allow-other-synthetic-id",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "bob",
+        "resource_id": "inventory-2",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "ALLOW"
+    },
+    {
+      "id": "deny-write",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "write",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-tenant",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "green",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-unauthenticated",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": false,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-no-entitlement",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": false,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-posture",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": false,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-suspended",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": true,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-stale",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 301
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-max-age",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 86400
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "deny-several",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "green",
+        "authenticated": true,
+        "entitled": false,
+        "posture_ok": true,
+        "suspended": true,
+        "signal_age_seconds": 20
+      },
+      "normalized": true,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-negative-age",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": -1
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-float-age",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 2.5
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-bool-age",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": true
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-auth-type",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": "true",
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-action",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "delete",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-schema",
+      "input": {
+        "schema_version": 2,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-id",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-extra",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20,
+        "client_admin": true
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-null",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": null,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-overage",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "posture_ok": true,
+        "suspended": false,
+        "signal_age_seconds": 86401
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-missing",
+      "input": {
+        "schema_version": 1,
+        "principal_id": "alice",
+        "resource_id": "inventory-1",
+        "action": "read",
+        "principal_tenant": "blue",
+        "resource_tenant": "blue",
+        "authenticated": true,
+        "entitled": true,
+        "suspended": false,
+        "signal_age_seconds": 20
+      },
+      "normalized": false,
+      "expected": "DENY"
+    },
+    {
+      "id": "invalid-array",
+      "input": [],
+      "normalized": false,
+      "expected": "DENY"
+    }
+  ]
+}

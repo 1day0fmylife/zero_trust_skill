@@ -1,0 +1,102 @@
+{
+  "": {
+    "entityTypes": {
+      "User": {
+        "memberOfTypes": [],
+        "shape": {
+          "type": "Record",
+          "attributes": {
+            "tenant": {
+              "type": "String",
+              "required": true
+            }
+          }
+        }
+      },
+      "Inventory": {
+        "memberOfTypes": [],
+        "shape": {
+          "type": "Record",
+          "attributes": {
+            "tenant": {
+              "type": "String",
+              "required": true
+            }
+          }
+        }
+      }
+    },
+    "actions": {
+      "read": {
+        "appliesTo": {
+          "principalTypes": [
+            "User"
+          ],
+          "resourceTypes": [
+            "Inventory"
+          ],
+          "context": {
+            "type": "Record",
+            "attributes": {
+              "authenticated": {
+                "type": "Boolean",
+                "required": true
+              },
+              "entitled": {
+                "type": "Boolean",
+                "required": true
+              },
+              "posture_ok": {
+                "type": "Boolean",
+                "required": true
+              },
+              "suspended": {
+                "type": "Boolean",
+                "required": true
+              },
+              "signal_age_seconds": {
+                "type": "Long",
+                "required": true
+              }
+            }
+          }
+        }
+      },
+      "write": {
+        "appliesTo": {
+          "principalTypes": [
+            "User"
+          ],
+          "resourceTypes": [
+            "Inventory"
+          ],
+          "context": {
+            "type": "Record",
+            "attributes": {
+              "authenticated": {
+                "type": "Boolean",
+                "required": true
+              },
+              "entitled": {
+                "type": "Boolean",
+                "required": true
+              },
+              "posture_ok": {
+                "type": "Boolean",
+                "required": true
+              },
+              "suspended": {
+                "type": "Boolean",
+                "required": true
+              },
+              "signal_age_seconds": {
+                "type": "Long",
+                "required": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

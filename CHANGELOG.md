@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — 2026-12-06
+
+- Add policy engineering profile, 10 local controls (91 total), profile index and one informative crosswalk group.
+- Add strict synthetic contract, Python reference, OPA/Rego and Cedar policies and schema, 25 shared vectors, eight unit tests and a pinned real-engine CI job.
+- Add lifecycle and policy review guidance; examples are not production enforcement or formal equivalence proofs.
+- Bump local catalog version while preserving earlier IDs; reassessment required.
+
 ## 0.3.0 — 2026-12-06
 
 - Add six engineering profiles (network, device, application, infrastructure, data, administration) and 30 local controls; preserve all previous IDs.

@@ -42,3 +42,9 @@ SP 800-207A развивает cloud-native аспекты SP 800-207. Доку�
 - Zero Trust Data: [NIST SP 1800-28](https://csrc.nist.gov/pubs/sp/1800/28/final); [NIST SP 800-162](https://csrc.nist.gov/pubs/sp/800/162/upd2/final).
 - Zero Trust Administration: [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/final); [NIST SP 800-63-4](https://pages.nist.gov/800-63-4/).
 - OAuth JWT assertions: [RFC 10070](https://www.rfc-editor.org/rfc/rfc10070.html), дополнительный источник по audience в применимой транзакции.
+
+## Policy Engineering v0.4.0
+
+- [OPA Policy Language](https://www.openpolicyagent.org/docs/policy-language), [Bundles](https://www.openpolicyagent.org/docs/management-bundles), [Decision Logs](https://www.openpolicyagent.org/docs/management-decision-logs).
+- [Cedar Authorization](https://docs.cedarpolicy.com/auth/authorization.html), [Validation](https://docs.cedarpolicy.com/policies/validation.html), [Security](https://docs.cedarpolicy.com/other/security.html).
+- [OPA v1.23.0](https://github.com/open-policy-agent/opa/releases/tag/v1.23.0), [Cedar CLI v4.15.0](https://github.com/cedar-policy/cedar/releases/tag/cedar-policy-cli-v4.15.0). Фиксированные версии и SHA-256 из метаданных релизов см. [lock](../policies/tools-lock.json). Проверка метаданных не является независимой проверкой подписи. Документация живых сайтов может меняться; для нормативной оценки фиксировать редакции. Дата сверки: 2026-12-06.
