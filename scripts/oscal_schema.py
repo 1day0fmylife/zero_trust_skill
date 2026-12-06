@@ -51,19 +51,40 @@ def fetch(directory):
             (Path(temp)/item["name"]).replace(directory/item["name"])
 
 def validate_document(document,schemas):
-    from jsonschema.validators import validator_for
-    from jsonschema import FormatChecker
+    from jsonschema.validators import validator_for, extend
+    from jsonschema import FormatChecker, ValidationError
     from referencing import Registry
+    import regex
+    checker = FormatChecker()
+
+    @checker.checks("regex", raises=regex.error)
+    def valid_pattern(value):
+        if isinstance(value,str):
+            regex.compile(value)
+        return True
+
+    def pattern(validator, expression, instance, schema):
+        if validator.is_type(instance,"string") and regex.search(expression,instance,timeout=0.2) is None:
+            yield ValidationError("String does not match schema pattern")
+
+    def pattern_properties(validator, expressions, instance, schema):
+        if validator.is_type(instance,"object"):
+            for expression, subschema in expressions.items():
+                for key,value in instance.items():
+                    if regex.search(expression,key,timeout=0.2):
+                        yield from validator.descend(value,subschema,path=key,schema_path=expression)
+
     require(isinstance(document,dict) and len(document)==1,"single OSCAL root required")
     root=next(iter(document))
     require(root in schemas,"unsupported model")
     require(document[root]["metadata"]["oscal-version"]==OSCAL_VERSION,"OSCAL version mismatch")
     schema=schemas[root]
-    validator=validator_for(schema)
-    validator.check_schema(schema)
-    # Empty registry: no automatic remote schema resolution.
-    validator(schema,registry=Registry(),format_checker=FormatChecker()).validate(document)
+    # The official schema uses Unicode property escapes unsupported by Python re.
+    validator=extend(validator_for(schema),{"pattern":pattern,"patternProperties":pattern_properties})
+    validator.check_schema(schema,format_checker=checker)
+    validator(schema,registry=Registry(),format_checker=checker).validate(document)
     return root
+
 
 def ids(records,key):
     values=[r[key] for r in records]
