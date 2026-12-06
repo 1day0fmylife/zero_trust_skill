@@ -43,7 +43,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m venv "$RUNNER_TEMP/oscal-venv"
-      - run: "$RUNNER_TEMP/oscal-venv/bin/python" -m pip install -r requirements-oscal.txt
-      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py fetch
-      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py verify
-      - run: "$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py bundle oscal/examples
+      - run: '"$RUNNER_TEMP/oscal-venv/bin/python" -m pip install -r requirements-oscal.txt'
+      - run: '"$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py fetch'
+      - run: '"$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py verify'
+      - run: '"$RUNNER_TEMP/oscal-venv/bin/python" scripts/oscal_schema.py bundle oscal/examples'
