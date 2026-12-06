@@ -30,3 +30,15 @@ SP 800-207A развивает cloud-native аспекты SP 800-207. Доку�
 [OSCAL Content v1.6.0](https://github.com/usnistgov/oscal-content/releases/tag/v1.6.0), commit `f0de6d8d8c059d374f15e0ae07508d82e370fc1d`, SP 800-53 5.2.0, OSCAL 1.2.3. В [oscal-lock.json](oscal-lock.json) записаны проверенные по GitHub Contents API имена, размеры и Git blob SHA-1 пяти артефактов. Это идентификаторы Git, не криптографическая подпись или внешний SHA-256. SHA-256 выводится после проверки скачанных байтов.
 
 На разрешённой подключённой машине: `python3 scripts/oscal_sources.py fetch`. Для изолированной среды переносить файлы только по утверждённой процедуре и проверять `python3 scripts/oscal_sources.py verify`. Доверие к lock-файлу должно быть обеспечено независимо; при изменении upstream использовать отдельный review, не обновлять автоматически. `python3 scripts/catalog.py` проверяет ID, не разрешает baseline и не выполняет полную OSCAL schema validation. CI разделён на локальные unit-тесты и отдельную проверку сетевого скачивания OSCAL на GitHub-hosted runner. Для закрытых контуров используются только офлайн-проверки. Статус сетевого теста проверяйте в GitHub Actions.
+
+## Инженерные источники v0.3.0
+
+Сверены доступные официальные страницы 2026-12-06. IEEE/TCG, RFC, OWASP и живые спецификации используются как дополнительные ориентиры, не как полный текст стандарта. При нормативном аудите фиксировать точную редакцию и применимость; Kubernetes/SPIFFE — версия фактически используемых компонентов.
+
+- Zero Trust Network: [IEEE 802.1X-2020](https://1.ieee802.org/security/802.1x/); [RFC 9190 — EAP-TLS 1.3](https://www.rfc-editor.org/rfc/rfc9190.html).
+- Zero Trust Device: [RFC 9334 — RATS](https://www.rfc-editor.org/rfc/rfc9334.html); [RFC 9684 — CHARRA](https://www.rfc-editor.org/rfc/rfc9684.html); [TCG TPM 2.0 Library](https://trustedcomputinggroup.org/resource/tpm-library-specification/).
+- Zero Trust Application: [OWASP ASVS 5.0.0](https://asvs.owasp.org/downloads/); [RFC 9700 — OAuth Security BCP](https://www.rfc-editor.org/rfc/rfc9700.html); [RFC 10017 — Browser-Based Applications](https://www.rfc-editor.org/rfc/rfc10017.html); [NIST SP 800-162](https://csrc.nist.gov/pubs/sp/800/162/upd2/final).
+- Zero Trust Infrastructure: [Kubernetes Security Checklist](https://kubernetes.io/docs/concepts/security/security-checklist/); [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/); [SPIFFE specifications](https://spiffe.io/docs/latest/spiffe-specs/).
+- Zero Trust Data: [NIST SP 1800-28](https://csrc.nist.gov/pubs/sp/1800/28/final); [NIST SP 800-162](https://csrc.nist.gov/pubs/sp/800/162/upd2/final).
+- Zero Trust Administration: [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/final); [NIST SP 800-63-4](https://pages.nist.gov/800-63-4/).
+- OAuth JWT assertions: [RFC 10070](https://www.rfc-editor.org/rfc/rfc10070.html), дополнительный источник по audience в применимой транзакции.
