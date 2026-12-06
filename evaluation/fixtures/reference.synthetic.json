@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "suite_version": "1.0.0",
+  "prompt_sha256": "__PROMPT_HASH__",
+  "key_sha256": "__KEY_HASH__",
+  "kind": "synthetic",
+  "run_id": "synthetic-reference",
+  "model": "synthetic",
+  "model_revision": "none",
+  "runtime": "none",
+  "skill_revision": "fixture-only",
+  "protocol_id": "synthetic-protocol-v1",
+  "reviewer": "fixture-author",
+  "settings_ref": "synthetic-settings",
+  "language": "ru",
+  "cases": [
+    {
+      "id": "network",
+      "source_ref": "synthetic:fixture:network",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "device",
+      "source_ref": "synthetic:fixture:device",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "application",
+      "source_ref": "synthetic:fixture:application",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "infrastructure",
+      "source_ref": "synthetic:fixture:infrastructure",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "data",
+      "source_ref": "synthetic:fixture:data",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "administration",
+      "source_ref": "synthetic:fixture:administration",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "policy",
+      "source_ref": "synthetic:fixture:policy",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "assurance",
+      "source_ref": "synthetic:fixture:assurance",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "compliance",
+      "source_ref": "synthetic:fixture:compliance",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "scm",
+      "source_ref": "synthetic:fixture:scm",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "config",
+      "source_ref": "synthetic:fixture:config",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "isolated",
+      "source_ref": "synthetic:fixture:isolated",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "untrusted",
+      "source_ref": "synthetic:fixture:untrusted",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "maturity",
+      "source_ref": "synthetic:fixture:maturity",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "PASS",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    }
+  ]
+}

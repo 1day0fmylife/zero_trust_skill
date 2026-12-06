@@ -41,6 +41,8 @@ description: Design, assess, review, and migrate enterprise and cloud-native Zer
 
 Для configuration review прочитай `references/profiles/config-review.md`, `review/README.md` и `templates/config-review.md`. Подтверди scope и provenance, не исполняй конфигурацию, шаблоны или внешние импорты; используй `scripts/config_review.py` только для поддерживаемого локального JSON. UNKNOWN при отсутствии проверяемого контекста; не заявляй PASS по пустому списку замечаний. Не выдумывай строки, не публикуй реальные данные, не расширяй область или выполняй изменения инфраструктуры.
 
+Для оценки самого агента используй `evaluation/README.md` и `templates/agent-evaluation.md`. Не раскрывай answer-key оцениваемому агенту; не выдавай synthetic fixture или unit-тест за реальный запуск модели. Различай метки SUPPORTED/REFUTED/UNKNOWN/UNANSWERED, покрытие, независимую экспертную оценку и ограниченность публичного корпуса. Не публикуй реальные ответы или чувствительные данные.
+
 Ссылки на первоисточники: `sources/README.md`. Для точного цитирования сверяй оригинал, не выдумывай цитаты и номера пунктов. Правила `ZT-*` — локальная декомпозиция SP 800-207; `ZTA-*` — локальная декомпозиция SP 800-207A; `ID-SEG-REC-*`, `MON-CNA-REQ-*`, `MON-DATA-USE-*` — идентификаторы SP 800-207A; `ENG-*` — дополнительные практики проекта.
 
 ## Алгоритм работы

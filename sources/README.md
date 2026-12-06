@@ -60,3 +60,10 @@ SP 800-207A развивает cloud-native аспекты SP 800-207. Доку�
 ## OSCAL Compliance Engineering v0.6.0
 
 [OSCAL 1.2.3 Reference](https://pages.nist.gov/OSCAL-Reference/models/v1.2.3/) и [официальный релиз](https://github.com/usnistgov/OSCAL/releases/tag/v1.2.3). Размеры и SHA-256 семи схем зафиксированы в [lock](../oscal/schemas-lock.json) из release metadata. Схемы загружаются отдельно. Сверены официальные страницы 2026-12-06; все metaschema constraints не проверяются.
+
+## AI Agent Evaluation v0.9.0
+
+- [NIST AI RMF 1.0](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10), 2023; [MEASURE](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/).
+- [NIST AI 600-1 Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence), 2024.
+
+Применены как ориентиры для воспроизводимой оценки; метрики и корпус локальные, не нормативная сертификация. Проверены официальные страницы 2026-12-07.
