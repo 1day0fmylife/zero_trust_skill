@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "kind": "informative-crosswalk",
+  "target": "NIST SP 800-53 5.2.0",
+  "mappings": [
+    {
+      "local_ids": [
+        "ZT-01",
+        "ZT-05"
+      ],
+      "nist_ids": [
+        "cm-8",
+        "ra-3",
+        "ra-5"
+      ],
+      "evidence": "Инвентарь, оценка риска, отчёт о состоянии",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ZT-03",
+        "ZT-04",
+        "ENG-03"
+      ],
+      "nist_ids": [
+        "ac-2",
+        "ac-3",
+        "ac-6"
+      ],
+      "evidence": "Жизненный цикл учётных записей, политика, тесты минимальных прав",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ZT-08",
+        "ZTA-14"
+      ],
+      "nist_ids": [
+        "ac-4",
+        "sc-7"
+      ],
+      "evidence": "Матрица информационных потоков, правила границ",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ZT-06",
+        "ID-SEG-REC-4"
+      ],
+      "nist_ids": [
+        "ia-2",
+        "ia-5",
+        "ia-11"
+      ],
+      "evidence": "MFA, управление аутентификаторами, повторная аутентификация",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ID-SEG-REC-1",
+        "ID-SEG-REC-2"
+      ],
+      "nist_ids": [
+        "sc-8",
+        "sc-12",
+        "sc-13",
+        "ia-3",
+        "ia-9"
+      ],
+      "evidence": "Защищённый канал, ключи и проверка идентичностей",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ID-SEG-REC-3",
+        "ID-SEG-REC-5"
+      ],
+      "nist_ids": [
+        "ac-3",
+        "ac-6"
+      ],
+      "evidence": "Авторизация сервисов и ресурсов",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "MON-CNA-REQ-3",
+        "ENG-07"
+      ],
+      "nist_ids": [
+        "au-2",
+        "au-3",
+        "au-6",
+        "au-9",
+        "au-12"
+      ],
+      "evidence": "События, корреляция, защита и генерация аудита",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ZT-07",
+        "MON-DATA-USE-1"
+      ],
+      "nist_ids": [
+        "ca-7",
+        "si-4"
+      ],
+      "evidence": "Мониторинг состояния и обработка сигналов",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-01",
+        "ZT-12"
+      ],
+      "nist_ids": [
+        "cp-2",
+        "cp-4",
+        "cp-10",
+        "ir-4"
+      ],
+      "evidence": "План непрерывности, испытания восстановления, реагирование",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-02",
+        "ENG-05"
+      ],
+      "nist_ids": [
+        "cm-3",
+        "cm-5",
+        "ac-5",
+        "sa-11"
+      ],
+      "evidence": "Управление изменениями, разделение обязанностей, тесты",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ZT-13",
+        "ENG-09"
+      ],
+      "nist_ids": [
+        "ca-2",
+        "ca-5",
+        "pl-2"
+      ],
+      "evidence": "Оценка контролей, план устранения, план безопасности",
+      "relation": "related"
+    }
+  ]
+}
