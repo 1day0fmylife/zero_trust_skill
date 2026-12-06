@@ -1,9 +1,15 @@
 # Changelog
 
+## 0.5.0 — 2026-12-06
+
+- Add threat modeling and architecture assurance profile, 10 local controls (101 total), STRIDE, risk governance and resilience guidance.
+- Add offline model validator, semantic record diff, synthetic model, review template and 12 unit tests.
+- Model validation is not runtime verification; preserve earlier IDs and reassess scope when upgrading.
+
 ## 0.4.0 — 2026-12-06
 
 - Add policy engineering profile, 10 local controls (91 total), profile index and one informative crosswalk group.
-- Add strict synthetic contract, Python reference, OPA/Rego and Cedar policies and schema, 25 shared vectors, eight unit tests and a pinned real-engine CI job.
+- Add strict synthetic contract, Python reference, OPA/Rego and Cedar policies and schema, 25 shared vectors, nine unit tests and a pinned real-engine CI job (including Cedar request serialization regression).
 - Add lifecycle and policy review guidance; examples are not production enforcement or formal equivalence proofs.
 - Bump local catalog version while preserving earlier IDs; reassessment required.
 

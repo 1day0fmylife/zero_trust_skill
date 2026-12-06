@@ -48,3 +48,11 @@ SP 800-207A развивает cloud-native аспекты SP 800-207. Доку�
 - [OPA Policy Language](https://www.openpolicyagent.org/docs/policy-language), [Bundles](https://www.openpolicyagent.org/docs/management-bundles), [Decision Logs](https://www.openpolicyagent.org/docs/management-decision-logs).
 - [Cedar Authorization](https://docs.cedarpolicy.com/auth/authorization.html), [Validation](https://docs.cedarpolicy.com/policies/validation.html), [Security](https://docs.cedarpolicy.com/other/security.html).
 - [OPA v1.23.0](https://github.com/open-policy-agent/opa/releases/tag/v1.23.0), [Cedar CLI v4.15.0](https://github.com/cedar-policy/cedar/releases/tag/cedar-policy-cli-v4.15.0). Фиксированные версии и SHA-256 из метаданных релизов см. [lock](../policies/tools-lock.json). Проверка метаданных не является независимой проверкой подписи. Документация живых сайтов может меняться; для нормативной оценки фиксировать редакции. Дата сверки: 2026-12-06.
+
+## Architecture Assurance v0.5.0
+
+- [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final), Final, сентябрь 2012 — риск.
+- [NIST SP 800-160 Vol. 2 Rev. 1](https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final), Final, декабрь 2021 — cyber resiliency engineering.
+- [Microsoft Threat Modeling Tool / STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-getting-started) — методика категорий угроз.
+
+Сверены официальные страницы 2026-12-06; не заявляется полное чтение PDF. Локальные инварианты и валидатор — инженерные дополнения.
