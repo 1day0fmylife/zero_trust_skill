@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.6.0",
+  "catalog_version": "0.7.0",
   "scope": "Вымышленный сервис инвентаризации: доступ на чтение",
   "system_version": "example-1",
   "assessor": "example-assessor",

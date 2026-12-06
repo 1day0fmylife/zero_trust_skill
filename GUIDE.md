@@ -204,3 +204,7 @@ SP 800-207 и 207A остаются архитектурной основой. �
 ## OSCAL Compliance Engineering v0.6.0
 
 [Профиль](references/profiles/compliance.md) и [учебный lab](oscal/README.md) разделяют модель контроля, реализацию, оценку и устранение рисков. JSON Schema не заменяет семантику baseline, цели оценки и независимую проверку доказательств.
+
+## SCM Integration v0.7.0
+
+[Профиль SCM](references/profiles/scm.md) и [контракт импорта](integrations/scm/README.md) описывают отделение каталога, scope, доказательств, оценки и риска от enforcement. План импорта не активирует политики, не изменяет систему и не подтверждает издателя.
