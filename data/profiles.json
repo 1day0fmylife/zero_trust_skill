@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.4.0",
+  "catalog_version": "0.5.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {
@@ -149,6 +149,37 @@
         "ENG-62",
         "ENG-63",
         "ENG-64"
+      ]
+    },
+    {
+      "id": "assurance",
+      "title": "Threat Modeling & Architecture Assurance",
+      "reference": "references/profiles/assurance.md",
+      "control_ids": [
+        "ZT-01",
+        "ZT-09",
+        "ZT-12",
+        "ZT-13",
+        "ENG-01",
+        "ENG-02",
+        "ENG-04",
+        "ENG-05",
+        "ENG-09",
+        "ENG-17",
+        "ENG-21",
+        "ENG-55",
+        "ENG-58",
+        "ENG-62",
+        "ENG-65",
+        "ENG-66",
+        "ENG-67",
+        "ENG-68",
+        "ENG-69",
+        "ENG-70",
+        "ENG-71",
+        "ENG-72",
+        "ENG-73",
+        "ENG-74"
       ]
     }
   ]

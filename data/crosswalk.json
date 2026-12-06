@@ -279,6 +279,34 @@
       ],
       "evidence": "Policy engineering: контракт, тесты, управление версиями и аудит; цели оценки определяются отдельно",
       "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-65",
+        "ENG-66",
+        "ENG-67",
+        "ENG-68",
+        "ENG-69",
+        "ENG-70",
+        "ENG-71",
+        "ENG-72",
+        "ENG-73",
+        "ENG-74"
+      ],
+      "nist_ids": [
+        "ra-3",
+        "pl-2",
+        "sa-8",
+        "ac-4",
+        "cp-2",
+        "cp-4",
+        "cp-10",
+        "ca-5",
+        "ca-7",
+        "cm-3"
+      ],
+      "evidence": "Architecture assurance: модель, риск, границы, отказ и повторная оценка; цели оценки отдельно",
+      "relation": "related"
     }
   ]
 }

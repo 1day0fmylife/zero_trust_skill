@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "catalog_version": "0.5.0",
+  "system_version": "example-1",
+  "scope": "Synthetic inventory architecture; declarations only",
+  "assessment_date": "2026-12-06",
+  "zones": [
+    {
+      "id": "user",
+      "owner": "example-owner"
+    },
+    {
+      "id": "service",
+      "owner": "example-owner"
+    },
+    {
+      "id": "control",
+      "owner": "example-owner"
+    }
+  ],
+  "components": [
+    {
+      "id": "client",
+      "zone": "user",
+      "kind": "subject",
+      "owner": "example-owner",
+      "critical": false
+    },
+    {
+      "id": "gateway",
+      "zone": "service",
+      "kind": "pep",
+      "owner": "example-owner",
+      "critical": true
+    },
+    {
+      "id": "inventory",
+      "zone": "service",
+      "kind": "resource",
+      "owner": "example-owner",
+      "critical": true
+    },
+    {
+      "id": "pdp",
+      "zone": "control",
+      "kind": "pdp",
+      "owner": "example-owner",
+      "critical": true
+    },
+    {
+      "id": "identity",
+      "zone": "control",
+      "kind": "identity",
+      "owner": "example-owner",
+      "critical": true
+    }
+  ],
+  "flows": [
+    {
+      "id": "read",
+      "source": "client",
+      "target": "inventory",
+      "protected": true,
+      "pep": "gateway",
+      "policy": "example-read-v1",
+      "owner": "example-owner",
+      "purpose": "Read synthetic inventory"
+    },
+    {
+      "id": "decision",
+      "source": "gateway",
+      "target": "pdp",
+      "protected": false,
+      "pep": null,
+      "policy": "example-control-channel",
+      "owner": "example-owner",
+      "purpose": "Policy decision"
+    },
+    {
+      "id": "context",
+      "source": "pdp",
+      "target": "identity",
+      "protected": false,
+      "pep": null,
+      "policy": "example-context-channel",
+      "owner": "example-owner",
+      "purpose": "Trusted identity attributes"
+    }
+  ],
+  "risks": [
+    {
+      "id": "risk-1",
+      "target": "pdp",
+      "category": "D",
+      "description": "Loss of decision service availability",
+      "impact": "high",
+      "likelihood": "unknown",
+      "status": "open",
+      "owner": "example-owner",
+      "control_ids": [
+        "ENG-69",
+        "ENG-70"
+      ],
+      "evidence": [],
+      "mitigation": "Approved local recovery plan"
+    }
+  ],
+  "stride": [
+    {
+      "id": "client",
+      "review": [
+        {
+          "category": "S",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "T",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "R",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "I",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "D",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "E",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        }
+      ]
+    },
+    {
+      "id": "gateway",
+      "review": [
+        {
+          "category": "S",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "T",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "R",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "I",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "D",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "E",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "review": [
+        {
+          "category": "S",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "T",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "R",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "I",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "D",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "E",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        }
+      ]
+    },
+    {
+      "id": "pdp",
+      "review": [
+        {
+          "category": "S",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "T",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "R",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "I",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "D",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "E",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "review": [
+        {
+          "category": "S",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "T",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "R",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "I",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "D",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        },
+        {
+          "category": "E",
+          "status": "UNKNOWN",
+          "rationale": "Synthetic example; not assessed"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "recovery-gateway",
+      "component": "gateway",
+      "expected": "Approved safe state and recovery on isolated test environment",
+      "owner": "example-owner",
+      "stop_condition": "Any unexpected behavior",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "recovery-inventory",
+      "component": "inventory",
+      "expected": "Approved safe state and recovery on isolated test environment",
+      "owner": "example-owner",
+      "stop_condition": "Any unexpected behavior",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "recovery-pdp",
+      "component": "pdp",
+      "expected": "Approved safe state and recovery on isolated test environment",
+      "owner": "example-owner",
+      "stop_condition": "Any unexpected behavior",
+      "status": "NOT_RUN",
+      "evidence": []
+    },
+    {
+      "id": "recovery-identity",
+      "component": "identity",
+      "expected": "Approved safe state and recovery on isolated test environment",
+      "owner": "example-owner",
+      "stop_condition": "Any unexpected behavior",
+      "status": "NOT_RUN",
+      "evidence": []
+    }
+  ]
+}
