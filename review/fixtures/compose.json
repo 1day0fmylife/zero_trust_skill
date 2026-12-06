@@ -1,0 +1,8 @@
+{
+  "services": {
+    "example": {
+      "image": "example.invalid/demo:1",
+      "privileged": false
+    }
+  }
+}

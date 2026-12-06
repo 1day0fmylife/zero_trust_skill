@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0 — 2026-12-06
+
+- Add configuration review profile, five local controls (116 total), six limited static rules for Kubernetes and resolved Compose JSON, JSON/SARIF output, review template and 14 unit tests.
+- No live scanning, rendering or automatic compliance determination; unsupported formats remain manual review.
+- Preserve prior IDs, update synthetic catalog-version fixtures. No general SARIF schema/consumer conformance claim.
+
 ## 0.7.0 — 2026-12-06
 
 - Add vendor-neutral SCM integration profile, five local controls (111 total), a read-only catalog import planner and ten unit tests.

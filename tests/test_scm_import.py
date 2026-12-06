@@ -21,7 +21,7 @@ class ScmImportTests(unittest.TestCase):
 
     def test_new(self):
         result=plan(self.current)
-        self.assertEqual(len(result["added"]),111)
+        self.assertEqual(len(result["added"]),116)
         self.assertFalse(result["applied"])
         self.assertTrue(result["approval_required"])
 
@@ -34,7 +34,7 @@ class ScmImportTests(unittest.TestCase):
             plan(self.parsed(self.doc),self.current)
 
     def test_upgrade_diff(self):
-        self.doc["version"]="0.8.0"
+        self.doc["version"]="0.9.0"
         removed=self.doc["controls"].pop()["id"]
         changed=self.doc["controls"][0]["id"]
         self.doc["controls"][0]["result"]="Changed"
