@@ -69,9 +69,9 @@ def cedar_decide(cedar, value, directory):
          "attrs": {"tenant": value["resource_tenant"]}, "parents": []},
     ]
     request = {
-        "principal": {"type": "User", "id": value["principal_id"]},
-        "action": {"type": "Action", "id": value["action"]},
-        "resource": {"type": "Inventory", "id": value["resource_id"]},
+        "principal": 'User::"' + value["principal_id"] + '"',
+        "action": 'Action::"' + value["action"] + '"',
+        "resource": 'Inventory::"' + value["resource_id"] + '"',
         "context": {key: value[key] for key in BOOL_FIELDS + ("signal_age_seconds",)},
     }
     ep, rp = directory / "entities.json", directory / "request.json"

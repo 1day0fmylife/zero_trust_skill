@@ -54,6 +54,16 @@ class PolicyLabTests(unittest.TestCase):
         with patch("policy_lab.run", return_value=subprocess.CompletedProcess([], 2, "DENY\n", "")), tempfile.TemporaryDirectory() as directory:
             self.assertEqual(cedar_decide("unused", self.valid, Path(directory)), "DENY")
 
+    def test_cedar_request_cli_format(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            with patch("policy_lab.run", return_value=subprocess.CompletedProcess([], 0, "ALLOW\n", "")):
+                self.assertEqual(cedar_decide("unused", self.valid, root), "ALLOW")
+            request = json.loads((root / "request.json").read_text(encoding="utf-8"))
+            self.assertEqual(request["principal"], 'User::"' + self.valid["principal_id"] + '"')
+            self.assertEqual(request["action"], 'Action::"read"')
+            self.assertEqual(request["resource"], 'Inventory::"' + self.valid["resource_id"] + '"')
+
     def test_opa_non_boolean_is_error(self):
         stdout = json.dumps({"result":[{"expressions":[{"value":"true"}]}]})
         with patch("policy_lab.run", return_value=subprocess.CompletedProcess([], 0, stdout, "")), tempfile.TemporaryDirectory() as directory:
