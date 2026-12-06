@@ -25,6 +25,7 @@
 | ENG-65, ENG-66, ENG-67, ENG-68, ENG-69, ENG-70, ENG-71, ENG-72, ENG-73, ENG-74 | RA-3, PL-2, SA-8, AC-4, CP-2, CP-4, CP-10, CA-5, CA-7, CM-3 | Architecture assurance: модель, риск, границы, отказ и повторная оценка; цели оценки отдельно |
 | ENG-75, ENG-76, ENG-77, ENG-78, ENG-79 | PL-2, CA-2, CA-5, CA-7, CM-3, AU-9 | OSCAL lifecycle: versions, assessment records, risk traceability; applicable objectives assessed separately |
 | ENG-80, ENG-81, ENG-82, ENG-83, ENG-84 | CA-7, CM-3, CM-8, AC-3, AC-5, AU-9 | SCM integration: controlled import, separation of duties and evidence provenance; not a normative mapping |
+| ENG-85, ENG-86, ENG-87, ENG-88, ENG-89 | CM-3, CM-6, CA-7, SA-11 | Configuration review: bounded static observations, provenance and regression review; not normative coverage |
 
 ## Процедура оценки
 

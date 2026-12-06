@@ -1,6 +1,6 @@
 # Zero Trust Architecture Skill
 
-Независимое инженерное руководство и Agent Skill для проектирования, ревью и поэтапного внедрения архитектуры Zero Trust (ZTA). Версия 0.7.0 · 2026-12-06 · русский язык.
+Независимое инженерное руководство и Agent Skill для проектирования, ревью и поэтапного внедрения архитектуры Zero Trust (ZTA). Версия 0.8.0 · 2026-12-06 · русский язык.
 
 Основа: NIST SP 800-207 (2020) и дополняющая публикация NIST SP 800-207A (2023). Это не официальный продукт NIST, не сертификация и не исчерпывающее нормативное заключение. Дополнительные инженерные правила помечаются `ENG`.
 
@@ -22,7 +22,7 @@
 - [Модель зрелости CISA](references/maturity.md) и [семь NSA pillars](references/nsa-pillars.md).
 - [Оценка зрелости](templates/maturity-assessment.md), [оценка контролей](templates/control-assessment.md).
 
-Матрица содержит 111 локальный/исходный ID. Это не полный каталог 800-53 и не официальная оценка CISA. Дополнительные источники перечислены с версиями и статусами; PDF не поставляются.
+Матрица содержит 116 локальных/исходный ID. Это не полный каталог 800-53 и не официальная оценка CISA. Дополнительные источники перечислены с версиями и статусами; PDF не поставляются.
 
 ## Инженерные профили v0.3.0
 
@@ -72,9 +72,17 @@
 
 Пять новых локальных контролей. Не является серверной интеграцией или системой автоматического воздействия.
 
+## Automated Configuration Review v0.8.0
+
+- [Профиль](references/profiles/config-review.md), [лаборатория](review/README.md), [шаблон](templates/config-review.md).
+- `python3 scripts/config_review.py kubernetes review/fixtures/pod.json` — шесть ограниченных правил для двух форматов; JSON/SARIF.
+- `python3 scripts/profile_scope.py config-review assurance` — проект области ревью.
+
+Другие технологии — экспертные чеклисты, не автоматические сканеры. Нет сетевых действий и исполнения конфигураций.
+
 ## Машиночитаемые контроли и доказательства
 
-- [data/catalog.json](data/catalog.json) — 111 локальный контроль, синхронизирован с Markdown.
+- [data/catalog.json](data/catalog.json) — 116 локальных контроль, синхронизирован с Markdown.
 - [data/crosswalk.json](data/crosswalk.json) — смысловые связи с SP 800-53, не эквивалентность.
 - [Методика доказательств](references/evidence.md), [пример отчёта](examples/assessment.example.json).
 - `python3 scripts/audit.py examples/assessment.example.json` — проверка структуры отчёта.

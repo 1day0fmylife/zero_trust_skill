@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "ZTR-K8S-001",
+      "control_ids": [
+        "ENG-43",
+        "ENG-86"
+      ],
+      "title": "Privileged container declared",
+      "recommendation": "Review necessity; prefer a workload profile with only required privileges.",
+      "severity": "warning"
+    },
+    {
+      "id": "ZTR-K8S-002",
+      "control_ids": [
+        "ENG-41",
+        "ENG-43"
+      ],
+      "title": "Host namespace sharing declared",
+      "recommendation": "Review host namespace use and approved isolation requirements.",
+      "severity": "warning"
+    },
+    {
+      "id": "ZTR-K8S-003",
+      "control_ids": [
+        "ENG-43",
+        "ENG-86"
+      ],
+      "title": "Host path volume declared",
+      "recommendation": "Review the approved volume source and scope of host access.",
+      "severity": "warning"
+    },
+    {
+      "id": "ZTR-COMPOSE-001",
+      "control_ids": [
+        "ENG-43",
+        "ENG-86"
+      ],
+      "title": "Privileged service declared",
+      "recommendation": "Review necessity and use a least-privilege service configuration.",
+      "severity": "warning"
+    },
+    {
+      "id": "ZTR-COMPOSE-002",
+      "control_ids": [
+        "ENG-41",
+        "ENG-43"
+      ],
+      "title": "Host namespace mode declared",
+      "recommendation": "Review network and process namespace isolation requirements.",
+      "severity": "warning"
+    },
+    {
+      "id": "ZTR-COMPOSE-003",
+      "control_ids": [
+        "ENG-43",
+        "ENG-86"
+      ],
+      "title": "All Linux capabilities requested",
+      "recommendation": "Review the required capabilities and restrict them to approved operations.",
+      "severity": "warning"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.7.0",
+  "catalog_version": "0.8.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {
@@ -221,6 +221,26 @@
         "ENG-82",
         "ENG-83",
         "ENG-84"
+      ]
+    },
+    {
+      "id": "config-review",
+      "title": "Automated Configuration Review",
+      "reference": "references/profiles/config-review.md",
+      "control_ids": [
+        "ZT-09",
+        "ZT-12",
+        "ENG-40",
+        "ENG-41",
+        "ENG-43",
+        "ENG-44",
+        "ENG-61",
+        "ENG-73",
+        "ENG-85",
+        "ENG-86",
+        "ENG-87",
+        "ENG-88",
+        "ENG-89"
       ]
     }
   ]

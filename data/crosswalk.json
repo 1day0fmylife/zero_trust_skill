@@ -345,6 +345,23 @@
       ],
       "evidence": "SCM integration: controlled import, separation of duties and evidence provenance; not a normative mapping",
       "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-85",
+        "ENG-86",
+        "ENG-87",
+        "ENG-88",
+        "ENG-89"
+      ],
+      "nist_ids": [
+        "cm-3",
+        "cm-6",
+        "ca-7",
+        "sa-11"
+      ],
+      "evidence": "Configuration review: bounded static observations, provenance and regression review; not normative coverage",
+      "relation": "related"
     }
   ]
 }
