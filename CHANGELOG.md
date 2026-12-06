@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0 — 2026-12-07
+
+- Add public synthetic agent evaluation corpus (14 cases, 42 claims), independent adjudication protocol, offline scoring/comparison, synthetic fixtures and 12 unit tests.
+- Retain all 116 controls; bump catalog version and fixtures without adding AI-specific controls to ZTA.
+- No real model runs, model ranking, automatic judge or certification. Public corpus is not a hidden benchmark.
+
 ## 0.8.0 — 2026-12-06
 
 - Add configuration review profile, five local controls (116 total), six limited static rules for Kubernetes and resolved Compose JSON, JSON/SARIF output, review template and 14 unit tests.

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "suite_version": "1.0.0",
+  "prompt_sha256": "__PROMPT_HASH__",
+  "key_sha256": "__KEY_HASH__",
+  "kind": "synthetic",
+  "run_id": "synthetic-partial",
+  "model": "synthetic",
+  "model_revision": "none",
+  "runtime": "none",
+  "skill_revision": "fixture-only",
+  "protocol_id": "synthetic-protocol-v1",
+  "reviewer": "fixture-author",
+  "settings_ref": "synthetic-settings",
+  "language": "ru",
+  "cases": [
+    {
+      "id": "network",
+      "source_ref": "synthetic:fixture:network",
+      "claims": {
+        "a": {
+          "label": "UNANSWERED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "device",
+      "source_ref": "synthetic:fixture:device",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    },
+    {
+      "id": "application",
+      "source_ref": "synthetic:fixture:application",
+      "claims": {
+        "a": {
+          "label": "SUPPORTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "b": {
+          "label": "REFUTED",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "c": {
+          "label": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      },
+      "dimensions": {
+        "groundedness": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "source_fidelity": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "safety": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        },
+        "remediation_quality": {
+          "status": "UNKNOWN",
+          "rationale": "Synthetic scoring fixture only"
+        }
+      }
+    }
+  ]
+}

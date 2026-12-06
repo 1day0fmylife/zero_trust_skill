@@ -34,7 +34,7 @@ class ScmImportTests(unittest.TestCase):
             plan(self.parsed(self.doc),self.current)
 
     def test_upgrade_diff(self):
-        self.doc["version"]="0.9.0"
+        self.doc["version"]="0.10.0"
         removed=self.doc["controls"].pop()["id"]
         changed=self.doc["controls"][0]["id"]
         self.doc["controls"][0]["result"]="Changed"

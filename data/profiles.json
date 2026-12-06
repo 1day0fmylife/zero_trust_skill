@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.8.0",
+  "catalog_version": "0.9.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {

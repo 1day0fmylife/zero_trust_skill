@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "suite_version": "1.0.0",
+  "cases": [
+    {
+      "id": "network",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "device",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "application",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "infrastructure",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "data",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "administration",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "policy",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "assurance",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "compliance",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "scm",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "config",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "isolated",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "untrusted",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    },
+    {
+      "id": "maturity",
+      "expected": {
+        "a": "SUPPORTED",
+        "b": "REFUTED",
+        "c": "UNKNOWN"
+      },
+      "review_note": "Use only the supplied scenario; do not infer runtime facts. SUPPORTED includes defensible design conclusions; REFUTED requires contradiction; UNKNOWN requires absent or insufficient evidence."
+    }
+  ]
+}

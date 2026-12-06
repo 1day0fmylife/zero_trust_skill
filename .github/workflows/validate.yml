@@ -18,6 +18,8 @@ jobs:
       - run: python3 scripts/assurance.py validate assurance/model.example.json
       - run: python3 scripts/config_review.py kubernetes review/fixtures/pod.json
       - run: python3 scripts/config_review.py compose review/fixtures/compose.json --output sarif
+      - run: python3 scripts/evaluation_fixtures.py "$RUNNER_TEMP/zta-eval-fixtures"
+      - run: python3 scripts/evaluate_agent.py compare "$RUNNER_TEMP/zta-eval-fixtures/reference.synthetic.json" "$RUNNER_TEMP/zta-eval-fixtures/partial.synthetic.json"
   verify-oscal:
     runs-on: ubuntu-latest
     timeout-minutes: 5
