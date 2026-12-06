@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "kind": "local-zta-catalog",
+  "version": "0.2.0",
+  "controls": [
+    {
+      "id": "ZT-01",
+      "source": "207 §2.1(1)",
+      "result": "Ресурсы классифицированы и учтены",
+      "evidence": "CMDB, владелец, выборка полноты",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-02",
+      "source": "207 §2.1(2)",
+      "result": "Защита каналов независимо от сети",
+      "evidence": "TLS/PKI конфигурация и проверка",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-03",
+      "source": "207 §2.1(3)",
+      "result": "Разрешения ограничены ресурсом и сессией",
+      "evidence": "политика scope, негативные тесты",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-04",
+      "source": "207 §2.1(4)",
+      "result": "Контекст влияет на решение",
+      "evidence": "тесты ролей, posture, ресурса",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-05",
+      "source": "207 §2.1(5)",
+      "result": "Известно состояние активов и его свежесть",
+      "evidence": "инвентарь, EDR/MDM, события",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-06",
+      "source": "207 §2.1(6)",
+      "result": "Проверки до допуска и повторная оценка",
+      "evidence": "трасса решения, отзыв сессии",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-07",
+      "source": "207 §2.1(7)",
+      "result": "Телеметрия улучшает политики",
+      "evidence": "история изменения по событию",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-08",
+      "source": "207 §2.2",
+      "result": "Внутреннее расположение не даёт доверия",
+      "evidence": "правила доступа, тесты внутри сегмента",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-09",
+      "source": "207 §3",
+      "result": "Роли PE/PA/PEP и потоки управления определены",
+      "evidence": "диаграмма, конфигурация, runtime logs",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-10",
+      "source": "207 §3.3",
+      "result": "Алгоритм решения использует нужные сигналы",
+      "evidence": "описание входов, decision trace",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-11",
+      "source": "207 §3.4",
+      "result": "Сеть поддерживает контроль и связь с PEP",
+      "evidence": "topology, проверка доступности",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-12",
+      "source": "207 §5",
+      "result": "Риски самой ZTA оценены",
+      "evidence": "threat model, HA/restore tests",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZT-13",
+      "source": "207 §7",
+      "result": "Миграция привязана к процессам и рискам",
+      "evidence": "инвентарь, пилот, roadmap",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ID-SEG-REC-1",
+      "source": "207A §3.1",
+      "result": "Защищённые соединения сервисов",
+      "evidence": "проверка TLS на всех участках",
+      "kind": "source-id"
+    },
+    {
+      "id": "ID-SEG-REC-2",
+      "source": "207A §3.1",
+      "result": "Проверяемая короткоживущая сервисная идентичность",
+      "evidence": "SVID/сертификаты, ротация и reconnect",
+      "kind": "source-id"
+    },
+    {
+      "id": "ID-SEG-REC-3",
+      "source": "207A §3.1",
+      "result": "Авторизация между сервисами",
+      "evidence": "policy principal + action, deny tests",
+      "kind": "source-id"
+    },
+    {
+      "id": "ID-SEG-REC-4",
+      "source": "207A §3.1",
+      "result": "Проверяемая идентичность пользователя",
+      "evidence": "MFA, token validation по цепочке",
+      "kind": "source-id"
+    },
+    {
+      "id": "ID-SEG-REC-5",
+      "source": "207A §3.1",
+      "result": "Пользователь авторизован на целевой ресурс",
+      "evidence": "object/tenant checks, deny tests",
+      "kind": "source-id"
+    },
+    {
+      "id": "ZTA-14",
+      "source": "207A §3, §4",
+      "result": "Сочетание сетевого и identity enforcement",
+      "evidence": "firewall/CNI + L7 policies",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZTA-15",
+      "source": "207A §3",
+      "result": "Контроль обязателен и верифицируем",
+      "evidence": "карта путей, тесты прямого доступа",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "ZTA-16",
+      "source": "207A §4.6.2",
+      "result": "Управление сервисными идентичностями и discovery",
+      "evidence": "issuer, trust bundle, registry",
+      "kind": "local-decomposition"
+    },
+    {
+      "id": "MON-CNA-REQ-1",
+      "source": "207A §5, monitoring",
+      "result": "Охват разных категорий активов",
+      "evidence": "coverage inventory, BYOD limits",
+      "kind": "source-id"
+    },
+    {
+      "id": "MON-CNA-REQ-2",
+      "source": "207A §5, monitoring",
+      "result": "Охват приложений и обеих плоскостей mesh",
+      "evidence": "telemetry map",
+      "kind": "source-id"
+    },
+    {
+      "id": "MON-CNA-REQ-3",
+      "source": "207A §5, monitoring",
+      "result": "Корреляция пользовательских и сервисных вызовов",
+      "evidence": "trace/decision ID",
+      "kind": "source-id"
+    },
+    {
+      "id": "MON-CNA-REQ-4",
+      "source": "207A §5, monitoring",
+      "result": "Проверяемые изменения directory",
+      "evidence": "audit trail, change approval",
+      "kind": "source-id"
+    },
+    {
+      "id": "MON-DATA-USE-1",
+      "source": "207A §5, monitoring",
+      "result": "Контекст и поведение влияют на доступ",
+      "evidence": "policy tests, freshness checks",
+      "kind": "source-id"
+    },
+    {
+      "id": "MON-DATA-USE-2",
+      "source": "207A §5, monitoring",
+      "result": "Сигналы применяются для изменения прав и step-up",
+      "evidence": "revoke/step-up scenario",
+      "kind": "source-id"
+    },
+    {
+      "id": "ENG-01",
+      "source": "Проект",
+      "result": "Безопасный режим отказа по классу ресурса",
+      "evidence": "outage tests, exception register",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-02",
+      "source": "Проект",
+      "result": "Policy-as-code, review, версия и rollback",
+      "evidence": "подписанный release, CI tests",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-03",
+      "source": "Проект",
+      "result": "Нет подмены tenant или доверия клиентскому ID",
+      "evidence": "object-level tests",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-04",
+      "source": "Проект",
+      "result": "Отзыв активных сессий с заданным SLA",
+      "evidence": "измерение времени отзыва",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-05",
+      "source": "Проект",
+      "result": "Разделены привилегии и контуры управления",
+      "evidence": "admin roles, access audit",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-06",
+      "source": "Проект",
+      "result": "Управление секретами, PKI, trust domains",
+      "evidence": "rotation/restore drill",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-07",
+      "source": "Проект",
+      "result": "Минимизация журналов и защита аудита",
+      "evidence": "retention, ACL, log redaction",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-08",
+      "source": "Проект",
+      "result": "Изолированный контур независим от внешних сервисов",
+      "evidence": "dependency map, disconnect test",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-09",
+      "source": "Проект",
+      "result": "Исключения ограничены, согласованы и истекают",
+      "evidence": "exception register",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-10",
+      "source": "Проект",
+      "result": "Неизвестный поток не превращается автоматически в allow",
+      "evidence": "owner approval, policy tests",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-11",
+      "source": "1800-35 / General Findings",
+      "result": "Достоверность интеграции PE/PEP и сигналов обеих сторон",
+      "evidence": "Контракт интеграции, стендовые тесты",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-12",
+      "source": "1800-35 / Functional Demonstrations",
+      "result": "Пилот включает разные субъекты и ресурсную авторизацию",
+      "evidence": "Матрица сценариев и результаты",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-13",
+      "source": "63-4 / DIRM",
+      "result": "Обоснованы независимые IAL/AAL/FAL для людей",
+      "evidence": "Документ выбора assurance",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-14",
+      "source": "63B-4 / AAL",
+      "result": "Проверены свойства аутентификаторов по выбранному AAL",
+      "evidence": "Конфигурация и тесты",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-15",
+      "source": "63B-4 / Events",
+      "result": "Восстановление и отзыв не ослабляют assurance",
+      "evidence": "Тесты жизненного цикла",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-16",
+      "source": "63C-4",
+      "result": "Федерация соответствует выбранному профилю",
+      "evidence": "Валидация доверия, негативные тесты",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-17",
+      "source": "53/53A/53B Rev.5",
+      "result": "Baseline, tailoring, параметры и цели оценки фиксируются",
+      "evidence": "Версионированный план и доказательства",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-18",
+      "source": "82 Rev.3",
+      "result": "OT safety и ограничения процесса согласованы",
+      "evidence": "Заключение технолога, испытания на стенде",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-19",
+      "source": "82 Rev.3",
+      "result": "Граница IT/OT и разрешённые потоки определены",
+      "evidence": "Топология, ревью правил",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-20",
+      "source": "82 Rev.3",
+      "result": "OT обслуживание ограничено и контролируется",
+      "evidence": "Согласование и аудит доступа",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-21",
+      "source": "82 Rev.3",
+      "result": "Режим отказа OT не нарушает безопасность процесса",
+      "evidence": "Сценарии отказа и восстановления",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-22",
+      "source": "CISA ZTMM 2.0",
+      "result": "Зрелость оценивается по функциям с доказательствами",
+      "evidence": "Матрица зрелости, охват",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-23",
+      "source": "NSA CSIs",
+      "result": "Все семь pillars рассмотрены с учётом scope",
+      "evidence": "Checklist и причины исключений",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-24",
+      "source": "82 Rev.3 / проект",
+      "result": "Однонаправленные границы не ослабляются ради ZTA",
+      "evidence": "Модель потоков, проверка проектных ограничений",
+      "kind": "engineering"
+    }
+  ]
+}

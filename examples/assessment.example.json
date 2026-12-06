@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "catalog_version": "0.2.0",
+  "scope": "Вымышленный сервис инвентаризации: доступ на чтение",
+  "system_version": "example-1",
+  "assessor": "example-assessor",
+  "assessment_date": "2026-12-06",
+  "scope_rationale": "Демонстрация формата; остальные контроли вне данного учебного примера.",
+  "control_ids": [
+    "ZT-03",
+    "ZT-06",
+    "ENG-04"
+  ],
+  "assessments": [
+    {
+      "control_id": "ZT-03",
+      "status": "PASS",
+      "rationale": "Синтетический пример, не доказательство для реальной системы.",
+      "evidence": [
+        {
+          "ref": "example://synthetic/read-test",
+          "method": "test",
+          "observed_at": "2026-12-06",
+          "system_version": "example-1",
+          "observation": "В вымышленном сценарии запрос ограничен конкретным ресурсом."
+        }
+      ]
+    },
+    {
+      "control_id": "ZT-06",
+      "status": "UNKNOWN",
+      "rationale": "Нет доказательств переоценки.",
+      "evidence": []
+    },
+    {
+      "control_id": "ENG-04",
+      "status": "UNKNOWN",
+      "rationale": "Отзыв не проверялся.",
+      "evidence": []
+    }
+  ]
+}

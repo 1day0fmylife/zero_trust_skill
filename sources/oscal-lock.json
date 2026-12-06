@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "repository": "usnistgov/oscal-content",
+  "release": "v1.6.0",
+  "commit": "f0de6d8d8c059d374f15e0ae07508d82e370fc1d",
+  "publication_version": "5.2.0",
+  "oscal_version": "1.2.3",
+  "files": [
+    {
+      "name": "NIST_SP-800-53_rev5_catalog.json",
+      "git_blob_sha1": "55eb9f2506cab43e051eeac6b48496246afcfd2c",
+      "size": 10448237,
+      "root": "catalog",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json"
+    },
+    {
+      "name": "NIST_SP-800-53_rev5_LOW-baseline_profile.json",
+      "git_blob_sha1": "84edda2906a0edcb5e180034119e0501fc57691e",
+      "size": 7234,
+      "root": "profile",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_LOW-baseline_profile.json"
+    },
+    {
+      "name": "NIST_SP-800-53_rev5_MODERATE-baseline_profile.json",
+      "git_blob_sha1": "f0d1a6ecffa9b033480563a1f46bbac3f4ec7c41",
+      "size": 10498,
+      "root": "profile",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_MODERATE-baseline_profile.json"
+    },
+    {
+      "name": "NIST_SP-800-53_rev5_HIGH-baseline_profile.json",
+      "git_blob_sha1": "9e275cbcc1e97e0ad52cb3dbd3cf668d653b409f",
+      "size": 12492,
+      "root": "profile",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline_profile.json"
+    },
+    {
+      "name": "NIST_SP-800-53_rev5_PRIVACY-baseline_profile.json",
+      "git_blob_sha1": "63c6ee354dbb2ddf17da03a3d186de26b9fabc2a",
+      "size": 6064,
+      "root": "profile",
+      "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/f0de6d8d8c059d374f15e0ae07508d82e370fc1d/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_PRIVACY-baseline_profile.json"
+    }
+  ]
+}

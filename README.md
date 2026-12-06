@@ -24,6 +24,19 @@
 
 Матрица содержит 51 локальный/исходный ID. Это не полный каталог 800-53 и не официальная оценка CISA. Дополнительные источники перечислены с версиями и статусами; PDF не поставляются.
 
+## Машиночитаемые контроли и доказательства
+
+- [data/catalog.json](data/catalog.json) — 51 локальный контроль, синхронизирован с Markdown.
+- [data/crosswalk.json](data/crosswalk.json) — смысловые связи с SP 800-53, не эквивалентность.
+- [Методика доказательств](references/evidence.md), [пример отчёта](examples/assessment.example.json).
+- `python3 scripts/audit.py examples/assessment.example.json` — проверка структуры отчёта.
+- `python3 scripts/oscal_sources.py fetch` — явная загрузка пяти фиксированных официальных OSCAL-файлов на разрешённой машине.
+- `python3 scripts/oscal_sources.py verify` — проверка локальных файлов без сети.
+- `python3 scripts/catalog.py` — проверка существования ID crosswalk в верифицированном каталоге.
+- `python3 -m unittest discover -s tests` — офлайн unit-тесты.
+
+Источники скачиваются отдельно, не включены в Git. Локальный JSON не является OSCAL Assessment Results.
+
 ## Установка скилла
 
 Скопируйте каталог целиком в директорию скиллов совместимого агента. Для OpenCode, например, используйте `.opencode/skills/zero-trust-architecture/` в проекте; для других клиентов проверьте путь и поддержку Agent Skills в их конфигурации. Название каталога должно совпадать с `name` в SKILL.md. Не переносите один SKILL.md без references/ и templates/.

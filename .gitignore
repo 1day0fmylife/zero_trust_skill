@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 sources/*.pdf.*
+sources/oscal/
+sources/*.pdf
+sources/SHA256SUMS
+assessments/

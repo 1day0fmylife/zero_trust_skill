@@ -4,6 +4,8 @@
 
 - Add six supplementary profiles and two assessment templates.
 - Extend matrix to 51 controls while preserving original IDs; distinguish local mappings from official requirements.
+- Add machine-readable local catalog and crosswalk, offline assessment validation, pinned OSCAL source import/verification and unit tests.
+- Fix Markdown control table and clarify local source identifiers.
 - Add source version register, maturity/control-assessment modes, evaluation scenarios and structural CI.
 - Keep SP 800-82 Rev. 4 draft out of final baseline.
 

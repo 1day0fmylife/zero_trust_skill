@@ -14,3 +14,4 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/check.py
       - run: bash -n scripts/fetch-sources.sh
+      - run: python3 -m unittest discover -s tests -v
