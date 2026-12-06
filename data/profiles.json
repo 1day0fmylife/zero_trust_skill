@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.6.0",
+  "catalog_version": "0.7.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {
@@ -200,6 +200,27 @@
         "ENG-77",
         "ENG-78",
         "ENG-79"
+      ]
+    },
+    {
+      "id": "scm",
+      "title": "Security Compliance Management Integration",
+      "reference": "references/profiles/scm.md",
+      "control_ids": [
+        "ZT-01",
+        "ZT-07",
+        "ZT-13",
+        "ENG-02",
+        "ENG-07",
+        "ENG-17",
+        "ENG-72",
+        "ENG-75",
+        "ENG-77",
+        "ENG-80",
+        "ENG-81",
+        "ENG-82",
+        "ENG-83",
+        "ENG-84"
       ]
     }
   ]

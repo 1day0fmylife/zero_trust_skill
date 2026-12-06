@@ -326,6 +326,25 @@
       ],
       "evidence": "OSCAL lifecycle: versions, assessment records, risk traceability; applicable objectives assessed separately",
       "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-80",
+        "ENG-81",
+        "ENG-82",
+        "ENG-83",
+        "ENG-84"
+      ],
+      "nist_ids": [
+        "ca-7",
+        "cm-3",
+        "cm-8",
+        "ac-3",
+        "ac-5",
+        "au-9"
+      ],
+      "evidence": "SCM integration: controlled import, separation of duties and evidence provenance; not a normative mapping",
+      "relation": "related"
     }
   ]
 }

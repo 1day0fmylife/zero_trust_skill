@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 — 2026-12-06
+
+- Add vendor-neutral SCM integration profile, five local controls (111 total), a read-only catalog import planner and ten unit tests.
+- Preserve old IDs, compare catalog revisions and require independent approval; never transfer assessments automatically or trigger enforcement.
+- No product API/DB integration, publisher verification or production import implemented.
+
 ## 0.6.0 — 2026-12-06
 
 - Add OSCAL compliance profile, five local controls (106 total), seven linked synthetic JSON documents and seven pinned official JSON schemas (downloaded separately).

@@ -15,10 +15,10 @@ class ProfileTests(unittest.TestCase):
 
     def test_all_profiles(self):
         result = select(self.index, self.catalog, [p["id"] for p in self.index["profiles"]])
-        self.assertTrue({f"ENG-{n}" for n in range(25, 80)} <= set(result["control_ids"]))
+        self.assertTrue({f"ENG-{n}" for n in range(25, 85)} <= set(result["control_ids"]))
         self.assertTrue(result["scope_requires_approval"])
         self.assertFalse(result["certification"])
-        self.assertEqual(len(result["control_ids"]) + len(result["not_selected_ids"]), 106)
+        self.assertEqual(len(result["control_ids"]) + len(result["not_selected_ids"]), 111)
 
     def test_union(self):
         a = select(self.index, self.catalog, ["network"])
