@@ -1,6 +1,6 @@
 # Zero Trust Architecture Skill
 
-Независимое инженерное руководство и Agent Skill для проектирования, ревью и поэтапного внедрения архитектуры Zero Trust (ZTA). Версия 0.3.0 · 2026-12-06 · русский язык.
+Независимое инженерное руководство и Agent Skill для проектирования, ревью и поэтапного внедрения архитектуры Zero Trust (ZTA). Версия 0.4.0 · 2026-12-06 · русский язык.
 
 Основа: NIST SP 800-207 (2020) и дополняющая публикация NIST SP 800-207A (2023). Это не официальный продукт NIST, не сертификация и не исчерпывающее нормативное заключение. Дополнительные инженерные правила помечаются `ENG`.
 
@@ -22,7 +22,7 @@
 - [Модель зрелости CISA](references/maturity.md) и [семь NSA pillars](references/nsa-pillars.md).
 - [Оценка зрелости](templates/maturity-assessment.md), [оценка контролей](templates/control-assessment.md).
 
-Матрица содержит 81 локальный/исходный ID. Это не полный каталог 800-53 и не официальная оценка CISA. Дополнительные источники перечислены с версиями и статусами; PDF не поставляются.
+Матрица содержит 91 локальный/исходный ID. Это не полный каталог 800-53 и не официальная оценка CISA. Дополнительные источники перечислены с версиями и статусами; PDF не поставляются.
 
 ## Инженерные профили v0.3.0
 
@@ -35,9 +35,19 @@
 
 30 новых локальных ENG-контролей; [машиночитаемый индекс профилей](data/profiles.json) предлагает область оценки, не заменяя анализ рисков. Для выбора нескольких профилей: `python3 scripts/profile_scope.py network device`. Результат — проект scope, не отчёт о прохождении контролей.
 
+## Policy Engineering v0.4.0
+
+- [Инженерный профиль](references/profiles/policy.md) — контракт PDP/PEP, инварианты, жизненный цикл, review и rollback.
+- [Policy lab](policies/README.md) — Python, OPA/Rego, Cedar и общий корпус из 25 синтетических запросов.
+- `python3 scripts/profile_scope.py policy application` — предлагаемая область ревью.
+- `python3 scripts/policy_lab.py` — офлайн проверка учебного контракта, реальные движки опциональны.
+- [Шаблон policy review](templates/policy-review.md).
+
+10 новых локальных контролей ENG-55–64. Это учебная модель, не production PDP и не доказательство соответствия.
+
 ## Машиночитаемые контроли и доказательства
 
-- [data/catalog.json](data/catalog.json) — 81 локальный контроль, синхронизирован с Markdown.
+- [data/catalog.json](data/catalog.json) — 91 локальный контроль, синхронизирован с Markdown.
 - [data/crosswalk.json](data/crosswalk.json) — смысловые связи с SP 800-53, не эквивалентность.
 - [Методика доказательств](references/evidence.md), [пример отчёта](examples/assessment.example.json).
 - `python3 scripts/audit.py examples/assessment.example.json` — проверка структуры отчёта.

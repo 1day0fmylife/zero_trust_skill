@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.3.0",
+  "catalog_version": "0.4.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {
@@ -121,6 +121,34 @@
         "ENG-52",
         "ENG-53",
         "ENG-54"
+      ]
+    },
+    {
+      "id": "policy",
+      "title": "Zero Trust Policy Engineering",
+      "reference": "references/profiles/policy.md",
+      "control_ids": [
+        "ZT-03",
+        "ZT-04",
+        "ZT-06",
+        "ZT-09",
+        "ZT-10",
+        "ENG-01",
+        "ENG-02",
+        "ENG-03",
+        "ENG-04",
+        "ENG-07",
+        "ENG-09",
+        "ENG-55",
+        "ENG-56",
+        "ENG-57",
+        "ENG-58",
+        "ENG-59",
+        "ENG-60",
+        "ENG-61",
+        "ENG-62",
+        "ENG-63",
+        "ENG-64"
       ]
     }
   ]
