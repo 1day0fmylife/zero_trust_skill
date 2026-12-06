@@ -1,0 +1,36 @@
+{
+  "catalog": {
+    "uuid": "00000000-0000-4000-8000-000000000001",
+    "metadata": {
+      "title": "Synthetic ZTA catalog",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "controls": [
+      {
+        "id": "demo-access",
+        "title": "Resource access",
+        "parts": [
+          {
+            "id": "demo-access_smt",
+            "name": "statement",
+            "prose": "Require explicit resource authorization."
+          }
+        ]
+      },
+      {
+        "id": "demo-review",
+        "title": "Review access",
+        "parts": [
+          {
+            "id": "demo-review_smt",
+            "name": "statement",
+            "prose": "Review access decisions using approved evidence."
+          }
+        ]
+      }
+    ]
+  }
+}

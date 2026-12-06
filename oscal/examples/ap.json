@@ -1,0 +1,29 @@
+{
+  "assessment-plan": {
+    "uuid": "00000000-0000-4000-8000-000000000005",
+    "metadata": {
+      "title": "Synthetic assessment plan",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "import-ssp": {
+      "href": "ssp.json"
+    },
+    "reviewed-controls": {
+      "control-selections": [
+        {
+          "include-controls": [
+            {
+              "control-id": "demo-access"
+            },
+            {
+              "control-id": "demo-review"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

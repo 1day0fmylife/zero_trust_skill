@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": "0.5.0",
+  "catalog_version": "0.6.0",
   "kind": "engineering-profile-suggestions",
   "profiles": [
     {
@@ -180,6 +180,26 @@
         "ENG-72",
         "ENG-73",
         "ENG-74"
+      ]
+    },
+    {
+      "id": "compliance",
+      "title": "OSCAL Compliance Engineering",
+      "reference": "references/profiles/compliance.md",
+      "control_ids": [
+        "ZT-01",
+        "ZT-13",
+        "ENG-02",
+        "ENG-07",
+        "ENG-17",
+        "ENG-22",
+        "ENG-72",
+        "ENG-74",
+        "ENG-75",
+        "ENG-76",
+        "ENG-77",
+        "ENG-78",
+        "ENG-79"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "local-zta-catalog",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "controls": [
     {
       "id": "ZT-01",
@@ -708,6 +708,41 @@
       "source": "SP 800-207 / 800-160v2r1 / проект",
       "result": "Доказательства и неизвестные области явно отделены от заявлений модели",
       "evidence": "Версия, scope, проверенные результаты и ограничения",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-75",
+      "source": "OSCAL 1.2.3 / SP 800-53A / проект",
+      "result": "Версии OSCAL и доверенные схемы зафиксированы",
+      "evidence": "Lock с SHA-256, проверка при импорте",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-76",
+      "source": "OSCAL 1.2.3 / SP 800-53A / проект",
+      "result": "Catalog Profile и SSP согласованы по выбранным контролям",
+      "evidence": "Проверка ссылок, утверждённый baseline и tailoring",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-77",
+      "source": "OSCAL 1.2.3 / SP 800-53A / проект",
+      "result": "План оценки и результаты связаны с конкретной версией SSP",
+      "evidence": "Ссылки, scope, provenance и доказательства",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-78",
+      "source": "OSCAL 1.2.3 / SP 800-53A / проект",
+      "result": "Открытые риски и наблюдения прослеживаются в POA&M",
+      "evidence": "Связанные UUID, мероприятия, владелец и срок",
+      "kind": "engineering"
+    },
+    {
+      "id": "ENG-79",
+      "source": "OSCAL 1.2.3 / SP 800-53A / проект",
+      "result": "Schema validation отделена от смысловой и фактической оценки",
+      "evidence": "Отчёт валидатора и документированные ограничения",
       "kind": "engineering"
     }
   ]

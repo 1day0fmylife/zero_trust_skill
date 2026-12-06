@@ -1,0 +1,61 @@
+{
+  "plan-of-action-and-milestones": {
+    "uuid": "00000000-0000-4000-8000-000000000007",
+    "metadata": {
+      "title": "Synthetic remediation plan",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization."
+    },
+    "import-ssp": {
+      "href": "ssp.json"
+    },
+    "observations": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000030",
+        "title": "Review not demonstrated",
+        "description": "Synthetic observation only; no real testing took place.",
+        "methods": [
+          "EXAMINE"
+        ],
+        "types": [
+          "finding"
+        ],
+        "collected": "2026-12-06T12:00:00Z"
+      }
+    ],
+    "risks": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000031",
+        "title": "Review evidence missing",
+        "description": "The synthetic scenario lacks review evidence.",
+        "statement": "Without confirmed review, effectiveness is unknown.",
+        "status": "open",
+        "deadline": "2027-01-31T12:00:00Z",
+        "related-observations": [
+          {
+            "observation-uuid": "00000000-0000-4000-8000-000000000030"
+          }
+        ]
+      }
+    ],
+    "poam-items": [
+      {
+        "uuid": "00000000-0000-4000-8000-000000000032",
+        "title": "Collect review evidence",
+        "description": "Illustrative action. Owner: example organization. Target date: 2027-01-31. No real remediation performed.",
+        "related-observations": [
+          {
+            "observation-uuid": "00000000-0000-4000-8000-000000000030"
+          }
+        ],
+        "related-risks": [
+          {
+            "risk-uuid": "00000000-0000-4000-8000-000000000031"
+          }
+        ]
+      }
+    ]
+  }
+}

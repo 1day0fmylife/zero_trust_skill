@@ -56,3 +56,7 @@ SP 800-207A развивает cloud-native аспекты SP 800-207. Доку�
 - [Microsoft Threat Modeling Tool / STRIDE](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-getting-started) — методика категорий угроз.
 
 Сверены официальные страницы 2026-12-06; не заявляется полное чтение PDF. Локальные инварианты и валидатор — инженерные дополнения.
+
+## OSCAL Compliance Engineering v0.6.0
+
+[OSCAL 1.2.3 Reference](https://pages.nist.gov/OSCAL-Reference/models/v1.2.3/) и [официальный релиз](https://github.com/usnistgov/OSCAL/releases/tag/v1.2.3). Размеры и SHA-256 семи схем зафиксированы в [lock](../oscal/schemas-lock.json) из release metadata. Схемы загружаются отдельно. Сверены официальные страницы 2026-12-06; все metaschema constraints не проверяются.

@@ -1,0 +1,152 @@
+{
+  "system-security-plan": {
+    "uuid": "00000000-0000-4000-8000-000000000004",
+    "metadata": {
+      "title": "Synthetic inventory SSP",
+      "last-modified": "2026-12-06T12:00:00Z",
+      "version": "0.1.0",
+      "oscal-version": "1.2.3",
+      "remarks": "Synthetic educational example, not evidence or authorization.",
+      "roles": [
+        {
+          "id": "owner",
+          "title": "Example owner"
+        }
+      ],
+      "parties": [
+        {
+          "uuid": "00000000-0000-4000-8000-000000000020",
+          "type": "organization",
+          "name": "Example organization"
+        }
+      ],
+      "responsible-parties": [
+        {
+          "role-id": "owner",
+          "party-uuids": [
+            "00000000-0000-4000-8000-000000000020"
+          ]
+        }
+      ]
+    },
+    "import-profile": {
+      "href": "profile.json"
+    },
+    "system-characteristics": {
+      "system-ids": [
+        {
+          "identifier-type": "https://example.invalid/system-id",
+          "id": "synthetic-inventory"
+        }
+      ],
+      "system-name": "Synthetic inventory",
+      "description": "Fictional educational system, not a real environment.",
+      "security-sensitivity-level": "low",
+      "system-information": {
+        "information-types": [
+          {
+            "uuid": "00000000-0000-4000-8000-000000000021",
+            "title": "Synthetic inventory records",
+            "description": "Fictional test data.",
+            "confidentiality-impact": {
+              "base": "fips-199-low"
+            },
+            "integrity-impact": {
+              "base": "fips-199-low"
+            },
+            "availability-impact": {
+              "base": "fips-199-low"
+            }
+          }
+        ]
+      },
+      "security-impact-level": {
+        "security-objective-confidentiality": "low",
+        "security-objective-integrity": "low",
+        "security-objective-availability": "low"
+      },
+      "status": {
+        "state": "under-development"
+      },
+      "authorization-boundary": {
+        "description": "Example application and its synthetic data."
+      },
+      "network-architecture": {
+        "description": "Not a deployed network."
+      },
+      "data-flow": {
+        "description": "Fictional read request."
+      }
+    },
+    "system-implementation": {
+      "users": [
+        {
+          "uuid": "00000000-0000-4000-8000-000000000022",
+          "title": "Example operator",
+          "role-ids": [
+            "owner"
+          ]
+        }
+      ],
+      "components": [
+        {
+          "uuid": "00000000-0000-4000-8000-000000000023",
+          "type": "this-system",
+          "title": "Synthetic inventory",
+          "description": "Example only.",
+          "status": {
+            "state": "under-development"
+          }
+        },
+        {
+          "uuid": "00000000-0000-4000-8000-000000000024",
+          "type": "software",
+          "title": "Example gateway",
+          "description": "Proposed enforcement component.",
+          "status": {
+            "state": "under-development"
+          },
+          "links": [
+            {
+              "href": "component-definition.json#00000000-0000-4000-8000-000000000010",
+              "rel": "component-definition"
+            }
+          ]
+        }
+      ]
+    },
+    "control-implementation": {
+      "description": "Planned implementation only.",
+      "implemented-requirements": [
+        {
+          "uuid": "00000000-0000-4000-8000-000000000025",
+          "control-id": "demo-access",
+          "by-components": [
+            {
+              "component-uuid": "00000000-0000-4000-8000-000000000024",
+              "uuid": "00000000-0000-4000-8000-000000000027",
+              "description": "Planned example; no runtime evidence.",
+              "implementation-status": {
+                "state": "planned"
+              }
+            }
+          ]
+        },
+        {
+          "uuid": "00000000-0000-4000-8000-000000000026",
+          "control-id": "demo-review",
+          "by-components": [
+            {
+              "component-uuid": "00000000-0000-4000-8000-000000000024",
+              "uuid": "00000000-0000-4000-8000-000000000028",
+              "description": "Planned example; no runtime evidence.",
+              "implementation-status": {
+                "state": "planned"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

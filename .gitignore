@@ -5,3 +5,6 @@ sources/oscal/
 sources/*.pdf
 sources/SHA256SUMS
 assessments/
+
+oscal/schemas/
+.venv/
