@@ -17,18 +17,19 @@ class AssessmentTests(unittest.TestCase):
         self.report = load_json(ROOT / "examples/assessment.example.json")
         catalog = load_json(ROOT / "data/catalog.json")
         self.ids = {c["id"] for c in catalog["controls"]}
+        self.version = catalog["version"]
         # Fixture remains portable even if tests are run before its nominal date.
         today = date.today().isoformat()
         self.report["assessment_date"] = today
         self.report["assessments"][0]["evidence"][0]["observed_at"] = today
 
     def check(self):
-        return validate(self.report, self.ids, "0.2.0")
+        return validate(self.report, self.ids, self.version)
 
     def test_valid(self):
         result = self.check()
         self.assertEqual(result["scope_count"], 3)
-        self.assertEqual(result["out_of_scope_count"], 48)
+        self.assertEqual(result["out_of_scope_count"], len(self.ids) - 3)
         self.assertFalse(result["evidence_verified"])
         self.assertFalse(result["certification"])
 

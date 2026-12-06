@@ -181,3 +181,14 @@ SP 800-207 и 207A остаются архитектурной основой. �
 ## Машиночитаемый аудит
 
 Используйте [профиль доказательств](references/evidence.md), локальный каталог и формальный scope. Сохраняйте исходные ID и версии. Ссылка на доказательство не доказывает его содержание, а наличие ID в OSCAL не доказывает эквивалентность или соблюдение baseline.
+
+## Инженерные профили v0.3.0
+
+- [Zero Trust Network](references/profiles/network.md)
+- [Zero Trust Device](references/profiles/device.md)
+- [Zero Trust Application](references/profiles/application.md)
+- [Zero Trust Infrastructure](references/profiles/infrastructure.md)
+- [Zero Trust Data](references/profiles/data.md)
+- [Zero Trust Administration](references/profiles/administration.md)
+
+Профили дополняют общую архитектуру: для сквозного потока проверяйте совместно сетевой допуск, устройство, identity сервиса, прикладные права, данные и административные пути. Предлагаемый scope не является автоматически достаточным. Используйте [индекс профилей](data/profiles.json) и [шаблон оценки](templates/profile-review.md).

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-06
+
+- Add six engineering profiles (network, device, application, infrastructure, data, administration) and 30 local controls; preserve all previous IDs.
+- Add machine-readable profile index and offline scope selection, six crosswalk groups, profile review template and tests.
+- Bump local catalog version; assessments require explicit catalog version and review when migrating. No automatic certification.
+
 ## 0.2.0 — 2026-12-06
 
 - Add six supplementary profiles and two assessment templates.

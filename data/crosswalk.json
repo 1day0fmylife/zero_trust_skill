@@ -149,6 +149,111 @@
       ],
       "evidence": "Оценка контролей, план устранения, план безопасности",
       "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-25",
+        "ENG-26",
+        "ENG-27",
+        "ENG-28",
+        "ENG-29"
+      ],
+      "nist_ids": [
+        "ac-4",
+        "sc-7",
+        "ia-3",
+        "cm-6"
+      ],
+      "evidence": "Профиль network: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-30",
+        "ENG-31",
+        "ENG-32",
+        "ENG-33",
+        "ENG-34"
+      ],
+      "nist_ids": [
+        "ia-3",
+        "ia-5",
+        "cm-8",
+        "si-7"
+      ],
+      "evidence": "Профиль device: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-35",
+        "ENG-36",
+        "ENG-37",
+        "ENG-38",
+        "ENG-39"
+      ],
+      "nist_ids": [
+        "ac-3",
+        "ac-6",
+        "ia-11",
+        "sa-11"
+      ],
+      "evidence": "Профиль application: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-40",
+        "ENG-41",
+        "ENG-42",
+        "ENG-43",
+        "ENG-44"
+      ],
+      "nist_ids": [
+        "ac-6",
+        "cm-3",
+        "cm-6",
+        "sc-8",
+        "si-7"
+      ],
+      "evidence": "Профиль infrastructure: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-45",
+        "ENG-46",
+        "ENG-47",
+        "ENG-48",
+        "ENG-49"
+      ],
+      "nist_ids": [
+        "ac-4",
+        "ac-6",
+        "sc-28",
+        "au-9",
+        "mp-6"
+      ],
+      "evidence": "Профиль data: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
+    },
+    {
+      "local_ids": [
+        "ENG-50",
+        "ENG-51",
+        "ENG-52",
+        "ENG-53",
+        "ENG-54"
+      ],
+      "nist_ids": [
+        "ac-2",
+        "ac-5",
+        "ac-6",
+        "ia-2",
+        "au-12"
+      ],
+      "evidence": "Профиль administration: конкретные цели оценки и применимость определяются отдельно",
+      "relation": "related"
     }
   ]
 }
